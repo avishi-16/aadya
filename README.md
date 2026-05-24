@@ -1,16 +1,27 @@
-# aadya
+# Aadya 🛡️
 
-A new Flutter project.
+Aadya is a real-time Flutter-based women safety mobile application designed to provide immediate assistance during unsafe or emergency situations. The app focuses on quick emergency response, safety communication and easy accessibility for users.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📱 Features
 
-A few resources to get you started if this is your first Flutter project:
+- 🚨 One-Tap SOS Alert System
+- 📞 Emergency Calling Feature
+- 💬 Instant Emergency Messaging
+- 🌐 Online & Offline SOS Messaging
+- 👨‍👩‍👧 SOS sent to trusted saved contacts instantly
+- ☎️ Women Safety Helpline Numbers with direct calling feature
+- 📍 Real-time emergency assistance support
+- 🎨 Accessible and user-friendly interface
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Technologies Used
+
+- Flutter
+- Dart
+- Firebase
+- Android Studio / VS Code
+
+---
