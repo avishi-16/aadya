@@ -1,10 +1,10 @@
-# Aadya 🛡️
+# Aadya 
 
 Aadya is a real-time Flutter-based women safety mobile application designed to provide immediate assistance during unsafe or emergency situations. The app focuses on quick emergency response, safety communication and easy accessibility for users.
 
 ---
 
-## 📱 Features
+## Features
 
 - 🚨 One-Tap SOS Alert System
 - 📞 Emergency Calling Feature
